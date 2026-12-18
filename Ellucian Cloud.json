@@ -612,7 +612,6 @@
                         "processing_options": {
                             "output_field": null
                         },
-                        "warning_only": [400],
                         "maxSessionCount": 10
                     }
                 },
